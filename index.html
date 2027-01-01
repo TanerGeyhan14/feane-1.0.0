@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Douwe Egberts Pendik</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="images/de_logo.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a class="navbar-brand" href="index.html">
+        <img src="images/de_logo.png" alt="Logo" style="height: 80px; margin-right: 10px;">
+        <span><strong style="font-size: 25px;">Douwe Egberts Pendik Marina</strong></span>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active"><strong style="font-size: 17px;">Anasayfa</strong><br></a></li>
+          <li><a href="#about"><strong style="font-size: 17px;">Hakkımızda</strong></a></li>
+          <li><a href="menu.html"><strong style="font-size: 17px;">Menü</strong></a></li>
+          <li><a href="#gallery"><strong style="font-size: 17px;">Galeri</strong></a></li>
+          <li><a href="#contact"><strong style="font-size: 17px;">İletişim</strong></a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section light-background" style="background-image: url('images/Galeri/douwe-egberts-coffee-cups.jpg'); background-size: cover; background-position: center;">
+      <div class="container">
+        <div class="row gy-4 justify-content-center justify-content-lg-between">
+          
+          <div class="col-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-center">
+            <h1 data-aos="fade-up" style="font-size: 90px;color: black;"> <strong>DOUWE EGBERTS</strong><br>PENDİK MARİNA</h1>
+            
+            <div class="d-flex flex-column" data-aos="fade-up" data-aos-delay="200" style="gap: 10px;margin-top: 60px;">
+                            
+              <a href="https://www.youtube.com/watch?v=A7kFUOmKBiM" class="glightbox btn-watch-video d-flex align-items-center" style="color: black;font-size: 20px;"><i class="bi bi-play-circle"></i><span><strong>Tanıtım Videomuz</strong></span></a>
+
+              <!-- Yeni Lokal Video Butonu -->
+              <a href="images/Galeri/tanitim-1.mp4" id="openVideo1" class="btn-watch-video d-flex align-items-center" style="cursor:pointer;font-size: 20px;">
+                <i class="bi bi-play-circle"></i><span><strong>Tanıtım Videomuz</strong></span>
+              </a>
+              <a href="images/Galeri/tanitim-2.mp4" id="openVideo2" class="btn-watch-video d-flex align-items-center" style="cursor:pointer;font-size: 20px;">
+                <i class="bi bi-play-circle"></i><span><strong>Tanıtım Videomuz</strong></span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Video Modal -->
+      <div id="videoModal1" style="
+          display:none; 
+          position:fixed; 
+          top:0; left:0; 
+          width:100vw; height:100vh; 
+          background:rgba(0,0,0,0.8); 
+          justify-content:center; 
+          align-items:center; 
+          z-index:10000;
+        ">
+        <div style="position:relative; width:80%; max-width:800px;">
+          <video id="modalVideo1" width="100%" controls autoplay>
+            <source src="images/Galeri/tanitim-1.mp4" type="video/mp4">
+            Tarayıcınız video etiketini desteklemiyor.
+          </video>
+          <button id="closeVideo1" style="
+              position:absolute; 
+              top:10px; right:10px; 
+              font-size:30px; 
+              background:none; 
+              border:none; 
+              color:white; 
+              cursor:pointer;
+            ">&times;</button>
+        </div>
+      </div>
+      <!-- Video Modal -->
+      <div id="videoModal2" style="
+          display:none; 
+          position:fixed; 
+          top:0; left:0; 
+          width:100vw; height:100vh; 
+          background:rgba(0,0,0,0.8); 
+          justify-content:center; 
+          align-items:center; 
+          z-index:10000;
+        ">
+        <div style="position:relative; width:80%; max-width:800px;">
+          <video id="modalVideo2" width="100%" controls autoplay>
+            <source src="images/Galeri/tanitim-2.mp4" type="video/mp4">
+            Tarayıcınız video etiketini desteklemiyor.
+          </video>
+          <button id="closeVideo2" style="
+              position:absolute; 
+              top:10px; right:10px; 
+              font-size:30px; 
+              background:none; 
+              border:none; 
+              color:white; 
+              cursor:pointer;
+            ">&times;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Hakkımızda<br></h2>
+        <p><span><strong>Douwe Egberts</strong></span> <span class="description-title"> <strong>Hakkında</strong></span></p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+            <img src="images/Galeri/s1.png" class="img-fluid mb-4" alt="">
+            <img src="images/Galeri/s2.png" class="img-fluid mb-4" alt="">
+            <div class="book-a-table">
+              <h3>Douwe Egberts Pendik Marina</h3>
+              <img src="images/de_logo.png" alt="Logo" style="height: 80px; margin-right: 10px;">
+            </div>
+          </div>
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="250">
+            <div class="content ps-0 ps-lg-5">
+              <p style="color: black;font-size: 20px;" class="fst-italic">
+                Douwe Egberts Coffee Pendik MarinTürk’te Yepyeni Bir Kahve Deneyimi Sunuyor!
+              </p>
+              <ul>
+                <li><i class="bi bi-check-circle-fill"></i> <span><strong style="color: #FF8000;">Douwe Egberts Coffee</strong>, kahve çeşitliliğinin yanı sıra geniş bir menü ile de dikkat çekiyor. Günlük taze çekilmiş kahvelerinin yanı sıra, dünya mutfağından seçkin lezzetlerle kahve severlere kendilerini özel hissettiriyor.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span><strong style="color: #FF8000;">Douwe Egberts Coffee</strong>‘de bir araya gelerek lezzet dolu anlar yaşamak isteyenleri bekliyor.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span>Dünya standartlarında kaliteli kahve deneyimi ve eşsiz atmosferiyle <strong style="color: #FF8000;">Douwe Egberts Coffee</strong>, Pendik MarinTürk‘te kahve severlerin yeni favorisi olmaya aday. Siz de lezzetin ve keyfin buluşma noktası olan bu mekanı keşfetmeye davetlisiniz!</span></li>
+              </ul>
+              <p>
+                <strong>Pendik MarinTürk Alışveriş Merkezi</strong>‘nin keyifli bir mola vermek isteyen kahve severler için harika bir haber var! Jacobs’un mücevheri, <strong>Türkiye’deki tek şubesi</strong> ile <strong style="color: #FF8000;">Douwe Egberts Coffee</strong>, kahve tutkunlarını unutulmaz bir lezzet yolculuğuna davet ediyor. <br><br><strong style="color: #FF8000;">Douwe Egberts Coffee</strong>, kahve dünyasının önde gelen isimlerinden Jacobs‘un üst kuruluşu olarak, <strong>Pendik MarinTürk</strong>’te <strong>500 m2</strong>’lik muazzam bir alana sahip olan tek şubesiyle kahve severlere farklı bir deneyim sunuyor. Markanın benzersiz tasarımı, dünya mutfağından lezzetlerle birleşerek misafirlerine unutulmaz bir atmosfer sunuyor.
+              </p>
+              <img src="images/Galeri/s3.png" class="img-fluid mb-4" alt="">
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+        <!-- Gallery Section -->
+    <section id="gallery-celebrities" class="gallery section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>GALERİMİZ</h2>
+        <p>
+          <span><strong>DOUWE EGBERTS</strong></span>
+          <span class="description-title"><strong>ÜNLÜLER</strong></span>
+        </p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="swiper gallery-celebrities">
+          <div class="swiper-wrapper">
+            <!-- Slider Items -->
+            <div class="swiper-slide">
+              <a class="glightbox-celebrities" data-gallery="gallery-celebrities" href="images/Galeri/dilarakacmaz-img-3.jpg">
+                <img src="images/Galeri/dilarakacmaz-img-3.jpg" class="img-fluid" alt="">
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="glightbox-celebrities" data-gallery="gallery-celebrities" href="images/Galeri/de-inf-img-1.jpg">
+                <img src="images/Galeri/de-inf-img-1.jpg" class="img-fluid" alt="">
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="glightbox-celebrities" data-gallery="gallery-celebrities" href="images/Galeri/funreall-img1.jpg">
+                <img src="images/Galeri/funreall-img1.jpg" class="img-fluid" alt="">
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="glightbox-celebrities" data-gallery="gallery-celebrities" href="images/Galeri/dilarakacmaz-img-2.jpg">
+                <img src="images/Galeri/dilarakacmaz-img-2.jpg" class="img-fluid" alt="">
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="glightbox-celebrities" data-gallery="gallery-celebrities" href="images/Galeri/mehmet-enli-img-1.jpg">
+                <img src="images/Galeri/mehmet-enli-img-1.jpg" class="img-fluid" alt="">
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="glightbox-celebrities" data-gallery="gallery-celebrities" href="images/Galeri/de-inf-img-2.jpg">
+                <img src="images/Galeri/de-inf-img-2.jpg" class="img-fluid" alt="">
+              </a>
+            </div>            
+            <div class="swiper-slide">
+              <a class="glightbox-celebrities" data-gallery="gallery-celebrities" href="images/Galeri/dilarakacmaz-img-4.jpg">
+                <img src="images/Galeri/dilarakacmaz-img-4.jpg" class="img-fluid" alt="">
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="glightbox-celebrities" data-gallery="gallery-celebrities" href="images/Galeri/de-inf-img-3.jpg">
+                <img src="images/Galeri/de-inf-img-3.jpg" class="img-fluid" alt="">
+              </a>
+            </div>
+            <!-- Diğer slide'lar... -->
+          </div>
+          <div class="swiper-pagination swiper-pagination-celebrities"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section dark-background">
+
+      <img src="assets/img/stats-bg.jpg" alt="" data-aos="fade-in">
+
+      <div class="container position-relative" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <p><strong style="color: aquamarine;">Dünya Mutfağından Şefler</strong></p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <p> <strong style="color: aquamarine;">Geniş Lezzet Yelpazesi</strong></p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              
+              <p> <strong style="color: aquamarine;">Deniz Manzarası Eşliğinde Geniş Kullanım Alanı</strong></p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <p> <strong style="color: aquamarine;">Güleryüzlü Çalışanlarımız</strong></p>
+            </div>
+          </div><!-- End Stats Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Stats Section -->
+
+    <!-- Events Section -->
+    <section id="events" class="events section">
+
+      <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 1,
+                  "spaceBetween": 40
+                },
+                "1200": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 1
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide event-item d-flex flex-column justify-content-end" style="background-image: url(assets/img/events-1.jpg)">
+              <h3 style="color: #FF8000;"> <strong>ÖZEL GÜN PARTİLERİ</strong></h3>
+              <p class="description">
+                Eşsiz deniz manzarası eşliğinde özel günlerinizde yanınızda olmaktan ve sizler için unutulmaz anılar yaşatmaktan keyif ve mutluluk duyacağız. Geniş kullanım alanı ile mekanımız her türlü özel günlerde sizlerin hizmetinizdedir.
+              </p>
+            </div><!-- End Event item -->
+
+            <div class="swiper-slide event-item d-flex flex-column justify-content-end" style="background-image: url(assets/img/events-2.jpg)">
+              <h3  style="color: #FF8000;"> <strong>CANLI MÜZİKLİ EĞLENCELER</strong></h3>
+              <p class="description">
+                Püfür püfür esen rüzgar ve deniz manzarasının tadına baharat olacak olan canlı müzik ve DJ performansları da Douwe Egberts repertuarında yerini almaktadır. Keyifli anlar geçirmeniz dileğiyle, sizleri bekliyoruz.
+              </p>
+            </div><!-- End Event item -->
+
+            <div class="swiper-slide event-item d-flex flex-column justify-content-end" style="background-image: url(assets/img/events-3.jpg)">
+              <h3 style="color: #FF8000;"><strong>DOĞUM GÜNÜ PARTİLERİ</strong></h3>
+              <p class="description">
+                Doğum günü kutlamaları kişilerin değerli hissetmesine tanık olan olaylardır. Sizler de en değerlileriniz için unutulmaz keyifli bir kutlama yapmak isterseniz doğru adres Douwe Egberts Pendik Marina.
+              </p>
+            </div><!-- End Event item -->
+
+            <div class="swiper-slide event-item d-flex flex-column justify-content-end" style="background-image: url(assets/img/events-4.jpg)">
+              <h3 style="color: #FF8000;"><strong>EVLİLİK TEKLİFLERİ</strong></h3>
+              <p class="description">
+                İnsan hayatının en önemli, en heyecanlı ve en unutulmaz anlarından biri olan evlilik kutlamalarında da sizlere hizmet etmekten onur duyarız. Sizlere çifte mutluluk yaşatacak organizasyonlarımız ile bir telefon uzağınızdayız.
+              </p>
+            </div><!-- End Event item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Events Section -->
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>GALERİMİZ</h2>
+        <p><span><strong>DOUWE EGBERTS</strong></span> <span class="description-title"> <strong>GALERİ</strong></span></p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "centeredSlides": true,
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 1,
+                  "spaceBetween": 0
+                },
+                "768": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 20
+                },
+                "1200": {
+                  "slidesPerView": 5,
+                  "spaceBetween": 20
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/5.png"><img src="images/Galeri/5.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/6.png"><img src="images/Galeri/6.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/7.png"><img src="images/Galeri/7.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/8.png"><img src="images/Galeri/8.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/9.png"><img src="images/Galeri/9.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/10.png"><img src="images/Galeri/10.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/11.png"><img src="images/Galeri/11.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/12.png"><img src="images/Galeri/12.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/13.png"><img src="images/Galeri/13.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/14.png"><img src="images/Galeri/14.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/15.png"><img src="images/Galeri/15.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/16.png"><img src="images/Galeri/16.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/17.png"><img src="images/Galeri/17.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="images/Galeri/18.png"><img src="images/Galeri/18.png" class="img-fluid" alt=""></a></div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Gallery Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>İLETİŞİM</h2>
+        <p><span><strong>DOUWE EGBERTS</strong></span> <span class="description-title"><strong>İLETİŞİM</strong></span></p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up">
+
+        <div class="mb-5">
+          <iframe style="width: 100%; height: 400px;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8367.631769906486!2d29.230400076835554!3d40.87052242789451!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cadcb4ce48867d%3A0x50e67c1e9ea3b444!2sDouwe%20Egberts%20Coffee!5e1!3m2!1str!2str!4v1749316922256!5m2!1str!2str" frameborder="0" allowfullscreen=""></iframe>
+        </div><!-- End Google Maps -->
+
+        <div class="row gy-4">
+
+          <div class="col-md-6">
+            <div class="info-item d-flex align-items-center" data-aos="fade-up">
+              <i class="icon bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Adres</h3>
+                <p><strong>Marintürk Çarşı A Blok No :4 Pendik-marina, 34890 Pendik/İstanbul</strong></p>
+              </div>
+            </div>
+          </div><!-- End Info Item -->
+          <div class="col-md-6">
+            <div class="info-item d-flex align-items-center" data-aos="fade-up">
+              <i class="icon bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Telefon</h3>
+                <p><strong>(0216) 511 42 42</strong></p>
+              </div>
+            </div>
+          </div><!-- End Info Item -->
+          <div class="col-md-6">
+            <div class="info-item d-flex align-items-center" data-aos="fade-up">
+              <i class="icon bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Email</h3>
+                <p><strong>bilgi@douweegbertspendik.com</strong></p>
+              </div>
+            </div>
+          </div><!-- End Info Item -->
+          <div class="col-md-6">
+            <div class="info-item d-flex align-items-center" data-aos="fade-up">
+              <i class="icon bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Çalışma Saatlerimiz<br></h3>
+                <p><strong>Pazartesi-Pazar: 07:00 - 02:00</strong></p>
+              </div>
+            </div>
+          </div><!-- End Info Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container">
+      <div class="row gy-3">
+        <div class="col-lg-3 col-md-6 d-flex">
+          <i class="bi bi-geo-alt icon"></i>
+          <div class="address">
+            <h4>Adres</h4>
+            <p><strong>Marintürk Çarşı A Blok No :4 Pendik-marina, 34890 Pendik/İstanbul</strong></p>
+            <p></p>
+          </div>
+
+        </div>
+
+        <div class="col-lg-3 col-md-6 d-flex">
+          <i class="bi bi-telephone icon"></i>
+          <div>
+            <h4>İletişim</h4>
+            <p>
+              <strong>Telefon:</strong> <span><strong>(0216) 511 42 42</strong></span><br>
+              <strong>Email:</strong> <span> <strong>bilgi@douweegberts.com</strong></span><br>
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 d-flex">
+          <i class="bi bi-clock icon"></i>
+          <div>
+            <h4>Çalışma Saatleri</h4>
+            <p>
+              <strong>Pazartesi-Pazar:</strong> <span><strong>07:00 - 02:00</strong></span><br>
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4>Bizi Takip Edin.</h4>
+          <div class="social-links d-flex">
+            <a href="https://www.youtube.com/@DouweEgbertsCoffeePendik" class="facebook"><i class="bi bi-youtube"></i></a>
+            <a href="https://www.instagram.com/douweegbertpendik/" class="instagram"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong style="color: #FF8000;" class="px-1 sitename">Douwe Egberts Pendik Marina.</strong><br> Douwe Egberts Pendik Marina bir <strong style="color: #FF8000;">Demkahve Gıda İth. İhr. San. Tic. Ltd. Şti.</strong> kuruluşudur. <br> <span>Tüm Hakları Saklıdır.</span></p>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script async src="//www.instagram.com/embed.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    // 1. GALERİ (ÜNLÜLER) - Swiper Ayarları
+    const swiperCelebrities = new Swiper('.gallery-celebrities', {
+      loop: true,
+      speed: 600,
+      autoplay: { delay: 5000 },
+      slidesPerView: 'auto',
+      centeredSlides: true,
+      pagination: {
+        el: '.swiper-pagination-celebrities',
+        clickable: true,
+      },
+      breakpoints: {
+        320: { slidesPerView: 1, spaceBetween: 0 },
+        768: { slidesPerView: 3, spaceBetween: 20 },
+        1200: { slidesPerView: 5, spaceBetween: 20 }
+      }
+    });
+
+    // 2. GALERİ (GENEL) - Swiper Ayarları
+    const swiperMain = new Swiper('.gallery-main', {
+      loop: true,
+      speed: 600,
+      autoplay: { delay: 5000 },
+      slidesPerView: 'auto',
+      centeredSlides: true,
+      pagination: {
+        el: '.swiper-pagination-main',
+        clickable: true,
+      },
+      breakpoints: {
+        320: { slidesPerView: 1, spaceBetween: 0 },
+        768: { slidesPerView: 3, spaceBetween: 20 },
+        1200: { slidesPerView: 5, spaceBetween: 20 }
+      }
+    });
+
+    // GLightbox Ayarları (Her galeri için ayrı)
+    const lightboxCelebrities = GLightbox({ selector: '.glightbox-celebrities' });
+    const lightboxMain = GLightbox({ selector: '.glightbox-main' });
+    AOS.init({
+      once: true,  // animasyon sadece bir kere oynasın
+    });
+    const openBtn1 = document.getElementById('openVideo1');
+    const modal1 = document.getElementById('videoModal1');
+    const closeBtn1 = document.getElementById('closeVideo1');
+    const video1 = document.getElementById('modalVideo1');
+
+    const openBtn2 = document.getElementById('openVideo2');
+    const modal2 = document.getElementById('videoModal2');
+    const closeBtn2 = document.getElementById('closeVideo2');
+    const video2 = document.getElementById('modalVideo2');
+
+    openBtn1.addEventListener('click', e => {
+      e.preventDefault();
+      modal1.style.display = 'flex';
+      video1.play();
+    });
+    closeBtn1.addEventListener('click', () => {
+      modal1.style.display = 'none';
+      video1.pause();
+      video1.currentTime = 0;
+    });
+    modal1.addEventListener('click', e => {
+      if (e.target === modal1) {
+        modal1.style.display = 'none';
+        video1.pause();
+        video1.currentTime = 0;
+      }
+    });
+
+    openBtn2.addEventListener('click', e => {
+      e.preventDefault();
+      modal2.style.display = 'flex';
+      video2.play();
+    });
+    closeBtn2.addEventListener('click', () => {
+      modal2.style.display = 'none';
+      video2.pause();
+      video2.currentTime = 0;
+    });
+    modal2.addEventListener('click', e => {
+      if (e.target === modal2) {
+        modal2.style.display = 'none';
+        video2.pause();
+        video2.currentTime = 0;
+      }
+    });
+  </script>
+
+</body>
+
+</html>
